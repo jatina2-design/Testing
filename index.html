@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Canadian Locums Intelligence & Growth Platform</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+        }
+        .glass-panel {
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased min-h-screen flex flex-col">
+
+    <header class="w-full glass-panel border-b border-gray-800 px-6 py-4 flex justify-between items-center z-50">
+        <div class="flex items-center space-x-3">
+            <div class="bg-blue-600 p-2.5 rounded-lg shadow-lg shadow-blue-500/20">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            </div>
+            <div>
+                <h1 class="text-xl font-bold tracking-tight text-white flex items-center">
+                    CANLOCUM <span class="text-xs bg-blue-500/10 text-blue-400 ml-2 px-2 py-0.5 rounded border border-blue-500/20 font-mono">INTELLIGENCE v2.6</span>
+                </h1>
+                <p class="text-xs text-gray-400">Enterprise Growth & Market Capture Engine</p>
+            </div>
+        </div>
+        <div class="flex items-center space-x-6">
+            <div class="text-right">
+                <p class="text-xs text-gray-400 font-medium">SYSTEM MARKET FOCUS</p>
+                <p class="text-sm font-semibold text-emerald-400 flex items-center justify-end">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-pulse"></span>ACTIVE 2026 CYCLES
+                </p>
+            </div>
+            <div class="h-8 w-px bg-gray-800"></div>
+            <div class="bg-gray-800/50 px-4 py-2 rounded-lg border border-gray-700/50 flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs border border-blue-500/30">CEO</div>
+                <span class="text-sm font-medium text-gray-300">Executive Suite</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="flex flex-1 w-full overflow-hidden">
+        
+        <aside class="w-64 glass-panel border-r border-gray-800 p-4 hidden lg:flex flex-col justify-between">
+            <div class="space-y-6">
+                <div>
+                    <label class="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-2">Operational Command</label>
+                    <nav class="space-y-1">
+                        <a href="#" class="flex items-center space-x-3 bg-blue-600 text-white px-3 py-2.5 rounded-lg text-sm font-medium shadow-md shadow-blue-600/10">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z"></path></svg>
+                            <span>Executive Boardroom</span>
+                        </a>
+                        <a href="#" class="flex items-center space-x-3 text-gray-400 hover:text-white hover:bg-gray-800/40 px-3 py-2.5 rounded-lg text-sm font-medium transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            <span>Live RFP Center</span>
+                        </a>
+                        <a href="#" class="flex items-center space-x-3 text-gray-400 hover:text-white hover:bg-gray-800/40 px-3 py-2.5 rounded-lg text-sm font-medium transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span>Revenue Engines</span>
+                        </a>
+                    </nav>
+                </div>
+                
+                <div>
+                    <label class="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-2">Market Segments</label>
+                    <div class="space-y-1">
+                        <div class="flex justify-between items-center text-xs p-2 rounded hover:bg-gray-800/30 text-gray-300">
+                            <span>Ontario Health</span><span class="font-mono text-blue-400 font-semibold">$42.5M</span>
+                        </div>
+                        <div class="flex justify-between items-center text-xs p-2 rounded hover:bg-gray-800/30 text-gray-300">
+                            <span>BC PHSA</span><span class="font-mono text-purple-400 font-semibold">$31.0M</span>
+                        </div>
+                        <div class="flex justify-between items-center text-xs p-2 rounded hover:bg-gray-800/30 text-gray-300">
+                            <span>Alberta AHS</span><span class="font-mono text-amber-400 font-semibold">$24.5M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-blue-950/20 border border-blue-800/30 p-3 rounded-xl">
+                <div class="flex items-center space-x-2 text-blue-400 text-xs font-semibold mb-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span>Strategic Advisory</span>
+                </div>
+                <p class="text-[11px] text-gray-400 leading-relaxed">Prioritizing the high-margin Anesthesiology and Psychiatry tracks offers the fastest path to capital efficiency.</p>
+            </div>
+        </aside>
+
+        <main class="flex-1 p-6 overflow-y-auto space-y-6">
+            
+            <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+                <div class="glass-panel p-5 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-blue-400"><svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg></div>
+                    <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Identified Pipeline Value</p>
+                    <p class="text-3xl font-bold font-mono mt-2 text-white">$165.5M</p>
+                    <div class="flex items-center text-xs text-emerald-400 font-medium mt-3">
+                        <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        <span>+24.1% vs Q4 2025 Benchmarks</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-emerald-400"><svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg></div>
+                    <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Active Open RFPs</p>
+                    <p class="text-3xl font-bold font-mono mt-2 text-emerald-400">14 Opportunities</p>
+                    <div class="flex items-center text-xs text-gray-400 font-medium mt-3">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-pulse"></span>5 High-Priority Master Agreements
+                    </div>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-purple-400"><svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg></div>
+                    <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Average Blended Gross Margin</p>
+                    <p class="text-3xl font-bold font-mono mt-2 text-purple-400">28.4%</p>
+                    <div class="flex items-center text-xs text-purple-300 font-medium mt-3">
+                        <span>Optimized via Specialized Clinical Sourcing</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-amber-400"><svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg></div>
+                    <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Onboarding License Velocity</p>
+                    <p class="text-3xl font-bold font-mono mt-2 text-amber-400">18.5 Days</p>
+                    <div class="flex items-center text-xs text-amber-400 font-medium mt-3">
+                        <span>Leveraging Accelerated Fast-Track Pipelines</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+                <div class="glass-panel p-5 rounded-2xl xl:col-span-2">
+                    <div class="flex justify-between items-center mb-4">
+                        <div>
+                            <h3 class="text-base font-bold text-white">24-Month Provincial Expansion Modelling</h3>
+                            <p class="text-xs text-gray-400">Strategic market capture targets modeled across core operational expansion phases</p>
+                        </div>
+                        <div class="bg-gray-800/50 px-3 py-1 rounded-md border border-gray-700 text-xs font-mono text-gray-300">CAD Millions</div>
+                    </div>
+                    <div class="h-72">
+                        <canvas id="expansionChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl">
+                    <div class="mb-4">
+                        <h3 class="text-base font-bold text-white">Specialty Contribution Metrics</h3>
+                        <p class="text-xs text-gray-400">Blended assessment of margin profile and open position volume</p>
+                    </div>
+                    <div class="h-72 flex items-center justify-center">
+                        <canvas id="specialtyChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section class="glass-panel rounded-2xl overflow-hidden">
+                <div class="p-5 border-b border-gray-800 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h3 class="text-base font-bold text-white">High-Priority Procurement Registry</h3>
+                        <p class="text-xs text-gray-400">Validated 2025-2026 open and upcoming framework contracts</p>
+                    </div>
+                    <span class="text-xs font-mono bg-blue-500/10 text-blue-400 px-3 py-1.5 rounded-lg border border-blue-500/20">5 Core Networks Mapped</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-gray-900/40 text-[11px] font-bold uppercase tracking-wider text-gray-400 border-b border-gray-800">
+                            <tr>
+                                <th class="p-4">RFP Identification / Framework</th>
+                                <th class="p-4">Authority & Target Hub</th>
+                                <th class="p-4">Specialty Scope</th>
+                                <th class="p-4 text-right">Est. Annual Value</th>
+                                <th class="p-4 text-center">Priority</th>
+                                <th class="p-4">Strategic Operational Response</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-800/60 font-medium text-gray-300">
+                            <tr class="hover:bg-gray-800/20 transition">
+                                <td class="p-4 font-mono text-white text-xs">OH-RFP-2026-M04</td>
+                                <td class="p-4">Ontario Health (Central/North Hubs)</td>
+                                <td class="p-4"><span class="bg-blue-500/10 text-blue-400 text-xs px-2 py-0.5 rounded border border-blue-500/20">Emergency / Anesthesia</span></td>
+                                <td class="p-4 text-right font-mono text-white">$15.0M</td>
+                                <td class="p-4 text-center"><span class="bg-emerald-500/10 text-emerald-400 text-xs px-2 py-0.5 rounded border border-emerald-500/20">9.6</span></td>
+                                <td class="p-4 text-xs text-gray-400">Deploying localized clinical recruiters to target graduates of Ontario residency programs.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-800/20 transition">
+                                <td class="p-4 font-mono text-white text-xs">BCH-RFSQ-025-RECRUIT</td>
+                                <td class="p-4">BC Health Authorities (PHSA Framework)</td>
+                                <td class="p-4"><span class="bg-purple-500/10 text-purple-400 text-xs px-2 py-0.5 rounded border border-purple-500/20">Psychiatry / Medicine</span></td>
+                                <td class="p-4 text-right font-mono text-white">$12.8M</td>
+                                <td class="p-4 text-center"><span class="bg-emerald-500/10 text-emerald-400 text-xs px-2 py-0.5 rounded border border-emerald-500/20">9.2</span></td>
+                                <td class="p-4 text-xs text-gray-400">Leveraging the streamlined Pacific cross-border licensure pathway for US-certified practitioners.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-800/20 transition">
+                                <td class="p-4 font-mono text-white text-xs">MHS-LOCUMS-2025-P2</td>
+                                <td class="p-4">Shared Health Manitoba (Rural Sectors)</td>
+                                <td class="p-4"><span class="bg-amber-500/10 text-amber-400 text-xs px-2 py-0.5 rounded border border-amber-500/20">Family / Hospitalists</span></td>
+                                <td class="p-4 text-right font-mono text-white">$7.3M</td>
+                                <td class="p-4 text-center"><span class="bg-amber-500/10 text-amber-400 text-xs px-2 py-0.5 rounded border border-amber-500/20">8.9</span></td>
+                                <td class="p-4 text-xs text-gray-400">Utilizing regional, grant-supported rural stabilization budgets to maximize margins.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-800/20 transition">
+                                <td class="p-4 font-mono text-white text-xs">AHS-CLIN-2026-081</td>
+                                <td class="p-4">Alberta Health Services (Integrated Networks)</td>
+                                <td class="p-4"><span class="bg-blue-500/10 text-blue-400 text-xs px-2 py-0.5 rounded border border-blue-500/20">Primary Care / Rural Emergency</span></td>
+                                <td class="p-4 text-right font-mono text-white">$10.6M</td>
+                                <td class="p-4 text-center"><span class="bg-amber-500/10 text-amber-400 text-xs px-2 py-0.5 rounded border border-amber-500/20">8.7</span></td>
+                                <td class="p-4 text-xs text-gray-400">Mitigating public retention gaps resulting from the transition to the PCPCM hybrid model.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-800/20 transition">
+                                <td class="p-4 font-mono text-white text-xs">ISC-FNIHB-2025-NWT</td>
+                                <td class="p-4">Indigenous Services Canada / Terr. Hubs</td>
+                                <td class="p-4"><span class="bg-red-500/10 text-red-400 text-xs px-2 py-0.5 rounded border border-red-500/20">Northern Fly-In Rotation</span></td>
+                                <td class="p-4 text-right font-mono text-white">$9.3M</td>
+                                <td class="p-4 text-center"><span class="bg-emerald-500/10 text-emerald-400 text-xs px-2 py-0.5 rounded border border-emerald-500/20">10.0</span></td>
+                                <td class="p-4 text-xs text-gray-400">Deploying a fully turn-key, premium-rate rotation framework optimized for remote clinics.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // 24-Month Provincial Modeling Data Visualizer
+            const ctxExpansion = document.getElementById('expansionChart').getContext('2d');
+            new Chart(ctxExpansion, {
+                type: 'line',
+                data: {
+                    labels: ['Q3 2026 (Launch)', 'Q4 2026', 'Q1 2027', 'Q2 2027', 'Q3 2027', 'Q4 2027', 'Q1 2028 (Mature)'],
+                    datasets: [
+                        {
+                            label: 'Ontario (ON)',
+                            data: [5.2, 12.4, 19.8, 26.5, 32.1, 38.4, 42.5],
+                            borderColor: '#3b82f6',
+                            backgroundColor: 'rgba(59, 130, 246, 0.05)',
+                            tension: 0.3,
+                            fill: true
+                        },
+                        {
+                            label: 'British Columbia (BC)',
+                            data: [3.1, 7.8, 12.2, 17.4, 22.0, 27.5, 31.0],
+                            borderColor: '#a855f7',
+                            backgroundColor: 'rgba(168, 85, 247, 0.05)',
+                            tension: 0.3,
+                            fill: true
+                        },
+                        {
+                            label: 'Alberta (AB)',
+                            data: [2.0, 5.1, 9.5, 13.2, 17.1, 21.3, 24.5],
+                            borderColor: '#f59e0b',
+                            backgroundColor: 'rgba(245, 158, 11, 0.05)',
+                            tension: 0.3,
+                            fill: true
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { labels: { color: '#9ca3af', font: { family: 'Inter', size: 11 } } }
+                    },
+                    scales: {
+                        x: { grid: { color: 'rgba(255,255,255,0.03)' }, ticks: { color: '#9ca3af' } },
+                        y: { grid: { color: 'rgba(255,255,255,0.03)' }, ticks: { color: '#9ca3af' } }
+                    }
+                }
+            });
+
+            // Specialty Contribution Breakdown
+            const ctxSpecialty = document.getElementById('specialtyChart').getContext('2d');
+            new Chart(ctxSpecialty, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Emergency Medicine', 'Anesthesiology', 'Psychiatry', 'Hospitalists / Internal', 'Rural Primary Care'],
+                    datasets: [{
+                        data: [30, 25, 20, 15, 10],
+                        backgroundColor: ['#3b82f6', '#a855f7', '#f59e0b', '#10b981', '#ef4444'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: { color: '#9ca3af', font: { family: 'Inter', size: 11 }, padding: 15 }
+                        }
+                    },
+                    cutout: '70%'
+                }
+            });
+        });
+    </script>
+</body>
+</html>
